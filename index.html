@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Keshar Amruttulya – Premium Gud Ki Chai Franchise | 512+ Outlets</title>
+<meta name="description" content="Keshar Amruttulya – India's premium gud ki chai franchise. 512+ outlets across 12+ states. Franchise package ₹2,55,000 + GST. Tea that inspires growth, values that build trust.">
+<link rel="icon" type="image/png" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Tiro+Devanagari+Hindi:ital@0;1&family=Poppins:wght@300;400;500;600;700&family=Yatra+One&display=swap" rel="stylesheet">
+<style>
+:root{
+  --maroon:#5a0b10; --maroon-2:#7a1016; --maroon-3:#8c1a1f;
+  --gold:#c9973a; --gold-2:#e8b54d; --gold-3:#f6d78a;
+  --cream:#fbf3e0; --cream-2:#f4e6c4; --brown:#2b1608; --brown-2:#4a2c17;
+  --shadow:0 10px 40px rgba(90,11,16,.18);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font-family:'Poppins','Tiro Devanagari Hindi',sans-serif;background:var(--cream);color:var(--brown);line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.dev{font-family:'Tiro Devanagari Hindi','Yatra One',serif}
+img{max-width:100%;display:block}
+a{color:inherit}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+
+/* ===== NAV ===== */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(43,22,8,.92);backdrop-filter:blur(14px);border-bottom:1px solid rgba(201,151,58,.35);transition:.3s}
+nav .container{display:flex;align-items:center;gap:28px;height:76px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo img{height:44px;width:auto;filter:drop-shadow(0 2px 6px rgba(0,0,0,.4))}
+.logo-text{font-family:'Yatra One',serif;font-size:22px;color:var(--gold-2);letter-spacing:.5px;line-height:1.1}
+.logo-text small{display:block;font-family:'Poppins';font-size:10px;color:var(--cream-2);letter-spacing:2.5px;text-transform:uppercase;font-weight:500}
+.nav-links{margin-left:auto;display:flex;gap:26px;list-style:none;align-items:center}
+.nav-links a{color:var(--cream-2);text-decoration:none;font-size:14.5px;font-weight:500;letter-spacing:.3px;position:relative;transition:.25s}
+.nav-links a:after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--gold);transition:.3s}
+.nav-links a:hover{color:var(--gold-2)}
+.nav-links a:hover:after{width:100%}
+.nav-cta{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:var(--brown)!important;padding:10px 22px;border-radius:999px;font-weight:600}
+.nav-cta:after{display:none}
+.nav-cta:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(201,151,58,.4)}
+.hamburger{display:none;background:none;border:none;color:var(--gold-2);font-size:26px;cursor:pointer}
+
+/* ===== HERO ===== */
+.hero{min-height:100vh;display:flex;align-items:center;background:
+  radial-gradient(ellipse 80% 60% at 70% 20%, rgba(201,151,58,.14), transparent),
+  radial-gradient(ellipse 60% 50% at 20% 80%, rgba(140,26,31,.35), transparent),
+  linear-gradient(160deg,#3d060a 0%, #5a0b10 45%, #2b1608 100%);
+  color:var(--cream);padding:140px 0 80px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M30 5c2 8 8 14 16 16-8 2-14 8-16 16-2-8-8-14-16-16 8-2 14-8 16-16z' fill='%23c9973a' fill-opacity='0.05'/%3E%3C/svg%3E");pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:2}
+.hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(201,151,58,.15);border:1px solid rgba(201,151,58,.45);color:var(--gold-2);padding:8px 20px;border-radius:999px;font-size:13.5px;font-weight:500;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:26px}
+.hero h1{font-size:clamp(38px,5.5vw,64px);line-height:1.15;font-weight:400;color:#fff;margin-bottom:8px}
+.hero h1 em{font-style:normal;background:linear-gradient(120deg,var(--gold-3),var(--gold-2),var(--gold));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.hero .tagline{font-size:clamp(16px,2vw,20px);color:var(--cream-2);font-style:italic;margin-bottom:36px;max-width:560px}
+.hero-stats{display:flex;gap:16px;flex-wrap:wrap;margin-bottom:40px}
+.stat-chip{background:rgba(255,255,255,.06);border:1px solid rgba(201,151,58,.4);border-radius:16px;padding:16px 24px;text-align:center;min-width:130px;backdrop-filter:blur(6px)}
+.stat-chip b{display:block;font-family:'Yatra One',serif;font-size:34px;color:var(--gold-2);line-height:1.1}
+.stat-chip span{font-size:13px;color:var(--cream-2);letter-spacing:.5px}
+.hero-ctas{display:flex;gap:16px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 34px;border-radius:999px;text-decoration:none;font-weight:600;font-size:16px;transition:.3s;border:none;cursor:pointer;font-family:'Poppins'}
+.btn-gold{background:linear-gradient(135deg,var(--gold),var(--gold-2));color:var(--brown);box-shadow:0 8px 26px rgba(201,151,58,.35)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(201,151,58,.5)}
+.btn-outline{border:2px solid var(--gold);color:var(--gold-2);background:transparent}
+.btn-outline:hover{background:rgba(201,151,58,.12);transform:translateY(-3px)}
+.hero-visual{position:relative}
+.hero-img{border-radius:24px;border:1px solid rgba(201,151,58,.5);box-shadow:0 30px 80px rgba(0,0,0,.5);transform:rotate(2deg);transition:.5s;overflow:hidden}
+.hero-img img{width:100%;height:100%;object-fit:cover}
+.hero-img:hover{transform:rotate(0deg) scale(1.02)}
+.float-card{position:absolute;background:rgba(43,22,8,.9);border:1px solid rgba(201,151,58,.5);border-radius:16px;padding:14px 20px;backdrop-filter:blur(10px);box-shadow:var(--shadow)}
+.float-card.b1{bottom:-24px;left:-30px;animation:float 5s ease-in-out infinite}
+.float-card.b2{top:-20px;right:-16px;animation:float 6s ease-in-out infinite reverse}
+.float-card b{display:block;color:var(--gold-2);font-size:20px;font-family:'Yatra One',serif}
+.float-card span{font-size:12.5px;color:var(--cream-2)}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+.scroll-hint{position:absolute;bottom:28px;left:50%;transform:translateX(-50%);color:var(--gold-2);font-size:24px;animation:bounce 2s infinite;opacity:.7}
+@keyframes bounce{0%,100%{transform:translate(-50%,0)}50%{transform:translate(-50%,10px)}}
+
+/* ===== SECTION HEADERS ===== */
+.sec-head{text-align:center;max-width:720px;margin:0 auto 64px}
+.sec-eyebrow{display:inline-block;color:var(--maroon-3);font-size:13px;font-weight:600;letter-spacing:3px;text-transform:uppercase;margin-bottom:14px;position:relative;padding:0 40px}
+.sec-eyebrow:before,.sec-eyebrow:after{content:"";position:absolute;top:50%;width:28px;height:1.5px;background:var(--gold)}
+.sec-eyebrow:before{left:0}.sec-eyebrow:after{right:0}
+.sec-head h2{font-size:clamp(30px,4vw,44px);color:var(--maroon);font-weight:400;line-height:1.25}
+.sec-head p{color:#6b5540;margin-top:16px;font-size:17px}
+
+/* ===== ABOUT ===== */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.about-visual{position:relative}
+.about-visual img{border-radius:22px;box-shadow:var(--shadow);width:100%}
+.about-visual:before{content:"";position:absolute;inset:-18px;border:2px solid var(--gold);border-radius:28px;opacity:.45;z-index:-1}
+.about-content h3{font-size:clamp(24px,3vw,32px);color:var(--maroon);margin-bottom:20px;font-weight:400}
+.about-content p{color:#5a4632;margin-bottom:18px}
+.about-points{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:28px}
+.about-point{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid #eadfc5;border-radius:14px;padding:16px;transition:.3s}
+.about-point:hover{border-color:var(--gold);transform:translateY(-3px);box-shadow:0 8px 22px rgba(90,11,16,.08)}
+.about-point .ic{width:38px;height:38px;flex-shrink:0;border-radius:10px;background:linear-gradient(135deg,var(--maroon),var(--maroon-3));color:var(--gold-2);display:grid;place-items:center;font-size:18px}
+.about-point b{display:block;font-size:15px;color:var(--brown)}
+.about-point span{font-size:13px;color:#8a715a}
+
+/* ===== STATS BAND ===== */
+.stats-band{background:linear-gradient(135deg,var(--maroon) 0%,#3d060a 100%);padding:70px 0;position:relative;overflow:hidden}
+.stats-band:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 20%,rgba(201,151,58,.15),transparent 60%)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative;z-index:2}
+.stat-big{text-align:center;padding:28px 16px;border-radius:20px;background:rgba(255,255,255,.05);border:1px solid rgba(201,151,58,.3);transition:.35s}
+.stat-big:hover{background:rgba(201,151,58,.12);transform:translateY(-6px);border-color:var(--gold)}
+.stat-big b{display:block;font-family:'Yatra One',serif;font-size:clamp(38px,4.5vw,54px);color:var(--gold-2);line-height:1.1}
+.stat-big span{color:var(--cream-2);font-size:15px;letter-spacing:.5px}
+
+/* ===== VISION MISSION ===== */
+.vm-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+.vm-card{background:#fff;border-radius:22px;padding:38px 30px;border:1px solid #eadfc5;position:relative;overflow:hidden;transition:.35s}
+.vm-card:before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:linear-gradient(90deg,var(--maroon),var(--gold))}
+.vm-card:hover{transform:translateY(-8px);box-shadow:var(--shadow);border-color:var(--gold)}
+.vm-card .vm-ic{width:64px;height:64px;border-radius:16px;background:linear-gradient(135deg,var(--maroon),var(--maroon-3));display:grid;place-items:center;font-size:28px;color:var(--gold-2);margin-bottom:22px}
+.vm-card h3{font-size:22px;color:var(--maroon);margin-bottom:12px}
+.vm-card p{color:#5a4632;font-size:15px}
+.vm-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.vm-tags span{background:var(--cream-2);border:1px solid #e3cd9b;color:var(--brown-2);font-size:12.5px;font-weight:500;padding:5px 14px;border-radius:999px}
+
+/* ===== WHY CHOOSE ===== */
+.why{background:linear-gradient(180deg,var(--cream) 0%,var(--cream-2) 100%)}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why-card{background:#fff;border-radius:18px;padding:32px 26px;border:1px solid #eadfc5;transition:.3s;position:relative}
+.why-card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(90,11,16,.1);border-color:var(--gold)}
+.why-num{font-family:'Yatra One',serif;font-size:44px;color:rgba(201,151,58,.3);position:absolute;top:18px;right:24px;line-height:1}
+.why-card h3{font-size:19px;color:var(--maroon);margin:14px 0 10px;padding-right:50px}
+.why-card p{font-size:14.5px;color:#6b5540}
+.why-card .ic{width:52px;height:52px;border-radius:14px;background:var(--cream);border:1px solid var(--gold);display:grid;place-items:center;font-size:24px}
+
+/* ===== INVESTMENT ===== */
+.invest-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.price-card{background:linear-gradient(150deg,var(--maroon) 0%,#3d060a 100%);border-radius:28px;padding:52px 44px;color:var(--cream);position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(90,11,16,.35)}
+.price-card:before{content:"";position:absolute;top:-60px;right:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(201,151,58,.25),transparent 70%)}
+.price-card .pk-tag{display:inline-block;background:rgba(201,151,58,.2);border:1px solid var(--gold);color:var(--gold-2);padding:6px 18px;border-radius:999px;font-size:12.5px;font-weight:600;letter-spacing:2px;text-transform:uppercase;margin-bottom:24px}
+.price-card .amount{font-family:'Yatra One',serif;font-size:clamp(46px,6vw,68px);color:var(--gold-2);line-height:1.1}
+.price-card .amount small{font-size:.42em;color:var(--cream-2);font-family:'Poppins';font-weight:400}
+.price-card ul{list-style:none;margin-top:30px;display:grid;gap:12px}
+.price-card li{display:flex;gap:12px;align-items:center;color:var(--cream-2);font-size:15px}
+.price-card li:before{content:"✦";color:var(--gold);flex-shrink:0}
+.invest-content h3{font-size:clamp(24px,3vw,32px);color:var(--maroon);margin-bottom:18px;font-weight:400}
+.invest-content p{color:#5a4632;margin-bottom:16px}
+.invest-note{margin-top:22px;background:#fff;border-left:4px solid var(--gold);border-radius:0 14px 14px 0;padding:18px 22px;font-size:14px;color:#6b5540;box-shadow:0 4px 14px rgba(0,0,0,.05)}
+.invest-note b{color:var(--maroon)}
+
+/* ===== PACKAGE ===== */
+.pkg-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.pkg-item{background:#fff;border-radius:18px;overflow:hidden;border:1px solid #eadfc5;transition:.35s}
+.pkg-item:hover{transform:translateY(-8px);box-shadow:var(--shadow)}
+.pkg-item .img-wrap{height:190px;background:linear-gradient(135deg,var(--cream-2),#efe0bd);display:grid;place-items:center;overflow:hidden;position:relative}
+.pkg-item .img-wrap img{width:100%;height:100%;object-fit:cover}
+.pkg-item .img-wrap .ph{font-size:52px;opacity:.5}
+.pkg-item .body{padding:20px}
+.pkg-item h4{font-family:'Tiro Devanagari Hindi',serif;font-size:17px;color:var(--maroon);margin-bottom:6px}
+.pkg-item p{font-size:13px;color:#8a715a}
+.pkg-cat{margin:44px 0 20px;font-size:14px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--maroon-3);display:flex;align-items:center;gap:14px}
+.pkg-cat:after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--gold),transparent)}
+
+/* ===== MENU ===== */
+.menu{background:linear-gradient(180deg,var(--cream-2),var(--cream))}
+.menu-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.menu-item{background:#fff;border-radius:20px;overflow:hidden;border:1px solid #eadfc5;transition:.35s;position:relative}
+.menu-item:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:var(--shadow)}
+.menu-item .mi-img{height:170px;overflow:hidden;background:linear-gradient(135deg,#f0e2c0,#e5d3a8)}
+.menu-item .mi-img img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.menu-item:hover .mi-img img{transform:scale(1.08)}
+.menu-item .mi-body{padding:20px;text-align:center}
+.menu-item h4{font-family:'Tiro Devanagari Hindi',serif;font-size:18px;color:var(--maroon);margin-bottom:4px}
+.menu-item .mi-desc{font-size:12.5px;color:#8a715a;margin-bottom:12px}
+.menu-item .price{display:inline-block;background:linear-gradient(135deg,var(--maroon),var(--maroon-3));color:var(--gold-2);font-family:'Yatra One',serif;font-size:21px;padding:6px 24px;border-radius:999px}
+.menu-item .badge{position:absolute;top:14px;left:14px;background:var(--gold);color:var(--brown);font-size:11px;font-weight:700;letter-spacing:1px;padding:5px 12px;border-radius:999px;text-transform:uppercase;z-index:2}
+.menu-note{text-align:center;margin-top:36px;color:#8a715a;font-size:14px;font-style:italic}
+
+/* ===== PROCESS ===== */
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;counter-reset:step}
+.step{background:#fff;border-radius:18px;padding:30px 20px;text-align:center;border:1px solid #eadfc5;position:relative;transition:.3s;counter-increment:step}
+.step:hover{transform:translateY(-6px);border-color:var(--gold);box-shadow:var(--shadow)}
+.step:before{content:counter(step,decimal-leading-zero);display:block;font-family:'Yatra One',serif;font-size:36px;color:var(--gold);margin-bottom:14px;line-height:1}
+.step h4{font-size:16px;color:var(--maroon);margin-bottom:8px;font-family:'Poppins';font-weight:600}
+.step p{font-size:13px;color:#8a715a}
+.step:not(:last-child):after{content:"→";position:absolute;right:-16px;top:50%;transform:translateY(-50%);color:var(--gold);font-size:20px;z-index:2}
+
+/* ===== REQUIREMENTS ===== */
+.req-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
+.req-list{display:grid;gap:14px}
+.req-item{display:flex;gap:16px;background:#fff;border:1px solid #eadfc5;border-radius:14px;padding:18px 20px;transition:.3s}
+.req-item:hover{border-color:var(--gold);transform:translateX(6px)}
+.req-item .ic{width:44px;height:44px;flex-shrink:0;border-radius:12px;background:linear-gradient(135deg,var(--maroon),var(--maroon-3));color:var(--gold-2);display:grid;place-items:center;font-size:20px}
+.req-item b{display:block;color:var(--brown);font-size:15.5px}
+.req-item span{font-size:13.5px;color:#8a715a}
+.req-visual img{border-radius:22px;box-shadow:var(--shadow);width:100%}
+
+/* ===== GALLERY ===== */
+.gallery{background:var(--brown)}
+.gallery .sec-head h2{color:var(--gold-2)}
+.gallery .sec-head p{color:#c9b58e}
+.gal-grid{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:220px;gap:16px}
+.gal-item{border-radius:16px;overflow:hidden;position:relative;cursor:pointer;border:1px solid rgba(201,151,58,.3)}
+.gal-item img{width:100%;height:100%;object-fit:cover;transition:.5s}
+.gal-item:hover img{transform:scale(1.1)}
+.gal-item:after{content:attr(data-cap);position:absolute;left:0;right:0;bottom:0;padding:30px 18px 14px;background:linear-gradient(transparent,rgba(43,22,8,.9));color:var(--gold-2);font-size:13.5px;opacity:0;transition:.35s}
+.gal-item:hover:after{opacity:1}
+.gal-item.tall{grid-row:span 2}
+.gal-item.wide{grid-column:span 2}
+
+/* ===== FAQ ===== */
+.faq-wrap{max-width:820px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid #eadfc5;border-radius:16px;margin-bottom:14px;overflow:hidden;transition:.3s}
+.faq-item.open{border-color:var(--gold);box-shadow:0 8px 24px rgba(90,11,16,.08)}
+.faq-q{width:100%;background:none;border:none;padding:22px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px;cursor:pointer;text-align:left;font:600 16.5px 'Poppins';color:var(--brown)}
+.faq-q .chev{width:34px;height:34px;flex-shrink:0;border-radius:50%;background:var(--cream-2);border:1px solid var(--gold);display:grid;place-items:center;color:var(--maroon);transition:.3s;font-size:14px}
+.faq-item.open .chev{transform:rotate(180deg);background:var(--maroon);color:var(--gold-2)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a-inner{padding:0 26px 24px;color:#6b5540;font-size:15px}
+
+/* ===== ENQUIRY ===== */
+.enquiry{background:linear-gradient(150deg,#3d060a,var(--maroon) 60%,#2b1608);color:var(--cream);position:relative;overflow:hidden}
+.enquiry:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 15% 20%,rgba(201,151,58,.12),transparent 50%)}
+.enq-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:70px;position:relative;z-index:2}
+.enq-info h2{color:#fff;font-size:clamp(30px,3.6vw,42px);margin-bottom:18px;font-weight:400}
+.enq-info>p{color:var(--cream-2);margin-bottom:36px}
+.enq-contact{display:grid;gap:18px;margin-bottom:36px}
+.enq-contact a{display:flex;gap:16px;align-items:center;text-decoration:none;background:rgba(255,255,255,.06);border:1px solid rgba(201,151,58,.35);border-radius:14px;padding:16px 20px;transition:.3s}
+.enq-contact a:hover{background:rgba(201,151,58,.15);transform:translateX(6px)}
+.enq-contact .ic{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--gold),var(--gold-2));display:grid;place-items:center;font-size:20px;color:var(--brown);flex-shrink:0}
+.enq-contact b{display:block;color:#fff;font-size:15.5px}
+.enq-contact span{font-size:13.5px;color:var(--cream-2)}
+.form-card{background:rgba(251,243,224,.04);border:1px solid rgba(201,151,58,.35);border-radius:26px;padding:42px;backdrop-filter:blur(8px)}
+.form-card h3{color:var(--gold-2);font-size:24px;margin-bottom:6px}
+.form-card>p{color:var(--cream-2);font-size:14px;margin-bottom:28px}
+.f-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:16px}
+.f-group{margin-bottom:16px}
+.f-group label{display:block;font-size:13px;font-weight:500;color:var(--gold-3);margin-bottom:7px;letter-spacing:.4px}
+.f-group input,.f-group select,.f-group textarea{width:100%;background:rgba(255,255,255,.07);border:1.5px solid rgba(201,151,58,.35);border-radius:12px;padding:14px 16px;color:#fff;font:400 15px 'Poppins';transition:.25s;outline:none}
+.f-group input::placeholder,.f-group textarea::placeholder{color:rgba(251,243,224,.45)}
+.f-group input:focus,.f-group select:focus,.f-group textarea:focus{border-color:var(--gold);background:rgba(255,255,255,.11);box-shadow:0 0 0 4px rgba(201,151,58,.15)}
+.f-group select option{color:var(--brown)}
+.f-group textarea{resize:vertical;min-height:100px}
+.form-note{font-size:12.5px;color:rgba(251,243,224,.55);margin-top:16px;text-align:center}
+.form-note b{color:var(--gold-2)}
+.form-success{display:none;text-align:center;padding:60px 20px}
+.form-success .tick{width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,var(--gold),var(--gold-2));display:grid;place-items:center;font-size:38px;color:var(--brown);margin:0 auto 24px}
+.form-success h3{color:#fff;font-size:26px;margin-bottom:10px}
+.form-success p{color:var(--cream-2)}
+
+/* ===== FOOTER ===== */
+footer{background:#1d0d0c;color:#c9b58e;padding:70px 0 0;border-top:1px solid rgba(201,151,58,.25)}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:50px;padding-bottom:54px}
+.foot-brand .logo-text{font-size:26px;margin-bottom:18px}
+.foot-brand p{font-size:14px;line-height:1.8;margin-bottom:22px}
+.socials{display:flex;gap:12px}
+.socials a{width:42px;height:42px;border-radius:12px;border:1px solid rgba(201,151,58,.4);display:grid;place-items:center;color:var(--gold-2);text-decoration:none;transition:.3s;font-size:17px}
+.socials a:hover{background:var(--gold);color:var(--brown);transform:translateY(-3px)}
+.foot-col h4{color:var(--gold-2);font-size:16px;font-weight:600;margin-bottom:22px;letter-spacing:.5px}
+.foot-col ul{list-style:none;display:grid;gap:12px}
+.foot-col a{color:#c9b58e;text-decoration:none;font-size:14px;transition:.25s}
+.foot-col a:hover{color:var(--gold-2);padding-left:6px}
+.foot-bottom{border-top:1px solid rgba(201,151,58,.18);padding:24px 0;display:flex;justify-content:space-between;align-items:center;font-size:13px;flex-wrap:wrap;gap:12px}
+
+/* ===== FLOATING ===== */
+.wa-float{position:fixed;right:22px;bottom:22px;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;color:#fff;font-size:30px;text-decoration:none;box-shadow:0 8px 26px rgba(37,211,102,.45);z-index:90;transition:.3s}
+.wa-float:hover{transform:scale(1.1)}
+.call-float{position:fixed;right:22px;bottom:94px;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--maroon),var(--maroon-3));display:grid;place-items:center;color:var(--gold-2);font-size:26px;text-decoration:none;box-shadow:0 8px 26px rgba(90,11,16,.45);z-index:90;transition:.3s;border:1px solid var(--gold)}
+.call-float:hover{transform:scale(1.1)}
+
+/* ===== REVEAL ANIM ===== */
+.reveal{opacity:0;transform:translateY(36px);transition:opacity .8s ease,transform .8s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:1024px){
+  .hero-grid,.about-grid,.invest-grid,.req-grid,.enq-grid{grid-template-columns:1fr;gap:44px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .vm-grid,.why-grid{grid-template-columns:repeat(2,1fr)}
+  .pkg-grid,.menu-grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .step:after{display:none}
+  .gal-grid{grid-template-columns:repeat(3,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+  section{padding:70px 0}
+  .nav-links{position:fixed;top:76px;left:0;right:0;background:rgba(43,22,8,.98);flex-direction:column;padding:24px;gap:18px;transform:translateY(-130%);transition:.4s;border-bottom:1px solid var(--gold);align-items:flex-start}
+  .nav-links.open{transform:none}
+  .hamburger{display:block;margin-left:auto}
+  .vm-grid,.why-grid,.pkg-grid,.menu-grid{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr}
+  .gal-grid{grid-template-columns:1fr 1fr;grid-auto-rows:180px}
+  .f-row{grid-template-columns:1fr}
+  .form-card{padding:28px 22px}
+  .float-card.b1{left:0}
+  .hero{padding-top:120px}
+  .foot-grid{grid-template-columns:1fr}
+  .foot-bottom{justify-content:center;text-align:center}
+}
+@media(max-width:520px){
+  .vm-grid,.why-grid,.pkg-grid,.menu-grid,.steps{grid-template-columns:1fr}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:14px}
+  .stat-chip{min-width:0;padding:14px 10px}
+  .gal-grid{grid-template-columns:1fr}
+  .gal-item.wide{grid-column:span 1}
+  .hero-ctas .btn{width:100%;justify-content:center}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="nav">
+  <div class="container">
+    <a class="logo" href="#home">
+      <img src="images/logo.png" alt="Keshar Logo">
+      <span class="logo-text">केशर<small>Amruttulya</small></span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">हमारे बारे में</a></li>
+      <li><a href="#menu">मेन्यू</a></li>
+      <li><a href="#investment">निवेश</a></li>
+      <li><a href="#package">पैकेज</a></li>
+      <li><a href="#process">प्रोसेस</a></li>
+      <li><a href="#gallery">गैलरी</a></li>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#enquiry" class="nav-cta">फ्रेंचाइजी लें</a></li>
+    </ul>
+    <button class="hamburger" id="hamBtn" aria-label="Menu">☰</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <div class="hero-badge">✦ भारत की सबसे मशहूर गुड़ की चाय</div>
+      <h1>चाय जो <em>प्रेरित</em> करे,<br>विश्वास जो <em>जोड़े</em></h1>
+      <p class="tagline">"Tea that inspires growth, values that build trust."</p>
+      <div class="hero-stats">
+        <div class="stat-chip"><b>512+</b><span>आउटलेट्स</span></div>
+        <div class="stat-chip"><b>12+</b><span>राज्य</span></div>
+        <div class="stat-chip"><b>₹2.55L</b><span>+ GST पैकेज</span></div>
+      </div>
+      <div class="hero-ctas">
+        <a href="#enquiry" class="btn btn-gold">फ्रेंचाइजी के लिए संपर्क करें →</a>
+        <a href="#menu" class="btn btn-outline">मेन्यू देखें</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-img"><img src="images/hero-chai.jpeg" alt="केशर अमृततुल्य गुड़ की चाय"></div>
+      <div class="float-card b1"><b>100%</b><span>Pure Gud, No Refined Sugar</span></div>
+      <div class="float-card b2"><b>512+</b><span>Successful Outlets</span></div>
+    </div>
+  </div>
+  <div class="scroll-hint">⌄</div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container about-grid">
+    <div class="about-visual reveal">
+      <img src="images/franchise-poster.jpeg" alt="Keshar Amruttulya Franchise Outlet">
+    </div>
+    <div class="about-content reveal">
+      <div class="sec-eyebrow" style="text-align:left">हमारी कहानी</div>
+      <h3>चाय सिर्फ एक पेय नहीं –<br>यह एक पल है, एक एहसास है</h3>
+      <p>Keshar Amruttulya की शुरुआत एक सरल से सपने से हुई – हर भारतीय घर तक प्रामाणिक, सेहतमंद गुड़ की चाय पहुँचाना। आज हम <b>512+ आउटलेट्स</b> और <b>12+ राज्यों</b> में अपनी पहचान बना चुके हैं।</p>
+      <p>हमारा मानना है कि चाय केवल एक beverage नहीं, बल्कि रिश्तों को जोड़ने वाला एक माध्यम है। इसीलिए हम हर कप में भरते हैं – असली दूध, शुद्ध गुड़, और सच्चा स्वाद।</p>
+      <div class="about-points">
+        <div class="about-point"><div class="ic">🍯</div><div><b>शुद्ध गुड़</b><span>प्राकृतिक, अनरिफाइंड</span></div></div>
+        <div class="about-point"><div class="ic">🌿</div><div><b>प्रीमियम चाय पत्ती</b><span>चुनिंदा बागानों से</span></div></div>
+        <div class="about-point"><div class="ic">🏪</div><div><b>प्रोवेन मॉडल</b><span>512+ सफल आउटलेट्स</span></div></div>
+        <div class="about-point"><div class="ic">🤝</div><div><b>पूर्ण सपोर्ट</b><span>सेटअप से ऑपरेशन तक</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats-band" style="padding:70px 0">
+  <div class="container stats-grid">
+    <div class="stat-big reveal"><b>512+</b><span>आउटलेट्स</span></div>
+    <div class="stat-big reveal"><b>12+</b><span>राज्यों में उपस्थिति</span></div>
+    <div class="stat-big reveal"><b>₹2,55,000</b><span>+ GST फ्रेंचाइजी पैकेज</span></div>
+    <div class="stat-big reveal"><b>100%</b><span>गुड़-आधारित मेन्यू</span></div>
+  </div>
+</section>
+
+<!-- VISION MISSION -->
+<section>
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">हमारा दृष्टिकोण</div>
+      <h2>विज़न, मिशन और मूल्य</h2>
+      <p>हर कप के पीछे एक स्पष्ट उद्देश्य है – आपकी सेहत, आपकी सफलता और आपका भरोसा।</p>
+    </div>
+    <div class="vm-grid">
+      <div class="vm-card reveal">
+        <div class="vm-ic">🎯</div>
+        <h3>हमारा विज़न</h3>
+        <p>चाय को देखने का दुनिया का नज़रिया बदलना – हर कप को सफलता का प्रतीक बनाना। हम उद्यमियों को ऑर्गेनिक, प्रामाणिक पेय के साथ अपना भविष्य बनाने में सशक्त करते हैं।</p>
+      </div>
+      <div class="vm-card reveal">
+        <div class="vm-ic">🚀</div>
+        <h3>हमारा मिशन</h3>
+        <p>सेहत और वेलनेस को बढ़ावा देने वाले ऑर्गेनिक, प्रामाणिक पेय हर घर और बिज़नेस तक पहुँचाना, और इच्छुक उद्यमियों के लिए फ्रेंचाइजी के अवसर बनाना।</p>
+      </div>
+      <div class="vm-card reveal">
+        <div class="vm-ic">💎</div>
+        <h3>कोर वैल्यूज़</h3>
+        <p>ये मूल्य हमारे बिज़नेस की नींव हैं और हर कप में भरोसा बनाते हैं।</p>
+        <div class="vm-tags">
+          <span>Keen-eyed</span><span>Empowerment</span><span>Sustainability</span>
+          <span>Honesty</span><span>Authenticity</span><span>Reliability</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY CHOOSE -->
+<section class="why">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">क्यों चुनें हमें</div>
+      <h2>Why Choose Keshar Amruttulya?</h2>
+    </div>
+    <div class="why-grid">
+      <div class="why-card reveal"><span class="why-num">01</span><div class="ic">🏆</div><h3>मज़बूत ब्रांड हैरिटेज</h3><p>512+ आउटलेट्स और 12+ राज्यों में स्थापित पहचान – एक भरोसेमंद नाम के साथ शुरुआत।</p></div>
+      <div class="why-card reveal"><span class="why-num">02</span><div class="ic">📋</div><h3>प्रोवेन बिज़नेस मॉडल</h3><p>पूरी तरह से टेस्टेड और स्टैंडर्डाइज़्ड ऑपरेशन मॉडल – दिन एक से ही सिस्टम के साथ काम।</p></div>
+      <div class="why-card reveal"><span class="why-num">03</span><div class="ic">📦</div><h3>एंड-टू-एंड सेटअप</h3><p>स्टील काउंटर से लेकर क्रॉकरी और ब्रांडिंग तक – सब कुछ एक ही पैकेज में।</p></div>
+      <div class="why-card reveal"><span class="why-num">04</span><div class="ic">🎓</div><h3>ट्रेनिंग और सपोर्ट</h3><p>चाय बनाने की ट्रेनिंग, स्टाफ गाइडेंस और ऑपरेशनल सपोर्ट – हर कदम पर।</p></div>
+      <div class="why-card reveal"><span class="why-num">05</span><div class="ic">📈</div><h3>सस्टेनेबल ग्रोथ</h3><p>गुड़ की चाय का बढ़ता ट्रेंड – सेहत और स्वाद दोनों का बढ़ता बाज़ार।</p></div>
+      <div class="why-card reveal"><span class="why-num">06</span><div class="ic">🤝</div><h3>पारदर्शी साझेदारी</h3><p>कोई छिपे शर्तें नहीं – स्पष्ट निवेश, स्पष्ट सपोर्ट, स्पष्ट सफलता।</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- INVESTMENT -->
+<section id="investment">
+  <div class="container invest-grid">
+    <div class="price-card reveal">
+      <span class="pk-tag">फ्रेंचाइजी पैकेज</span>
+      <div class="amount">₹2,55,000 <small>+ GST</small></div>
+      <ul>
+        <li>8ft स्टेनलेस स्टील सर्विस काउंटर</li>
+        <li>गैस बर्नर और किचन इक्विपमेंट</li>
+        <li>क्रॉकरी और सर्विंग सामग्री</li>
+        <li>LED बोर्ड और ब्रांडिंग मटेरियल</li>
+        <li>मेन्यू कार्ड और ब्रांड मैस्कट</li>
+        <li>ट्रेनिंग और ऑपरेशनल सपोर्ट</li>
+      </ul>
+    </div>
+    <div class="invest-content reveal">
+      <div class="sec-eyebrow" style="text-align:left">निवेश विवरण</div>
+      <h3>एक स्मार्ट निवेश,<br>एक स्थायी पहचान</h3>
+      <p>₹2,55,000 + GST में आपको मिलता है एक पूरी तरह तैयार, ब्रांडेड चाय आउटलेट – जिसमें स्टील इक्विपमेंट, क्रॉकरी, ब्रांडिंग और ट्रेनिंग सब शामिल है।</p>
+      <p>चाय ₹10 की, लागत लगभग ₹5 – हर कप पर मोटा मुनाफ़ा। स्थान, बिक्री और मैनेजमेंट पर वास्तविक आय निर्भर करती है।</p>
+      <div class="invest-note">
+        <b>ध्यान दें:</b> यह एक सकल अनुमान है। वास्तविक लाभ स्थान, किराया, स्टाफ और बिक्री पर निर्भर करता है। हम कोई गारंटीड ROI या पेबैक पीरियड का दावा नहीं करते।
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PACKAGE -->
+<section id="package" style="background:var(--cream-2)">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">पैकेज में क्या मिलेगा</div>
+      <h2>फ्रेंचाइजी पैकेज सामग्री</h2>
+      <p>हर आइटम प्रीमियम क्वालिटी का – आपका आउटलेट दिन एक से ही शानदार दिखे।</p>
+    </div>
+
+    <div class="pkg-cat reveal">स्टेनलेस स्टील इक्विपमेंट</div>
+    <div class="pkg-grid">
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">🛠️</span></div><div class="body"><h4>8ft सर्विस काउंटर</h4><p>स्टेनलेस स्टील, प्रीमियम फिनिश</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">🔥</span></div><div class="body"><h4>गैस बर्नर</h4><p>कमर्शियल ग्रेड</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">🚰</span></div><div class="body"><h4>सिंगल वॉश बेसिन</h4><p>SS 304 क्वालिटी</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">🗄️</span></div><div class="body"><h4>वर्क टेबल</h4><p>स्टेनलेस स्टील</p></div></div>
+    </div>
+
+    <div class="pkg-cat reveal">ब्रांडिंग और डिस्प्ले</div>
+    <div class="pkg-grid">
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">💡</span></div><div class="body"><h4>LED एक्रेलिक बोर्ड</h4><p>ग्लोइंग ब्रांड साइनेज</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">📜</span></div><div class="body"><h4>स्क्रॉलिंग LED बोर्ड</h4><p>मूविंग मैसेज डिस्प्ले</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">📋</span></div><div class="body"><h4>मेन्यू कार्ड</h4><p>प्रीमियम प्रिंटेड</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">🖼️</span></div><div class="body"><h4>ब्रांडिंग फ्रेम्स</h4><p>टी बेनिफिट्स प्रिंट सहित</p></div></div>
+    </div>
+
+    <div class="pkg-cat reveal">क्रॉकरी और किचन</div>
+    <div class="pkg-grid">
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">☕</span></div><div class="body"><h4>कटिंग चाय ग्लास</h4><p>ब्रांडेड सेट</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">🍽️</span></div><div class="body"><h4>क्रॉकरी सेट</h4><p>सर्विंग के लिए</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">🧸</span></div><div class="body"><h4>ब्रांड मैस्कट</h4><p>आउटलेट डिस्प्ले</p></div></div>
+      <div class="pkg-item reveal"><div class="img-wrap"><span class="ph">🍳</span></div><div class="body"><h4>किचन इक्विपमेंट</h4><p>पूरी तैयारी के साथ</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">हमारा मेन्यू</div>
+      <h2>चाय और बेवरेज मेन्यू</h2>
+      <p>जहाँ प्रामाणिकता प्रीमियम गुणवत्ता से मिलती है</p>
+    </div>
+    <div class="menu-grid">
+      <div class="menu-item reveal"><span class="badge">Bestseller</span><div class="mi-img"><img src="images/hero-chai.jpeg" alt="Gud Ki Chai"></div><div class="mi-body"><h4>गुड़ की चाय</h4><p class="mi-desc">असली गुड़, अमृततुल्य स्वाद</p><span class="price">₹10</span></div></div>
+      <div class="menu-item reveal"><div class="mi-img"><span style="font-size:60px;display:grid;place-items:center;height:100%">🍵</span></div><div class="mi-body"><h4>मसाला चाय</h4><p class="mi-desc">खड़े मसालों का तड़का</p><span class="price">₹10</span></div></div>
+      <div class="menu-item reveal"><div class="mi-img"><span style="font-size:60px;display:grid;place-items:center;height:100%">🫖</span></div><div class="mi-body"><h4>ब्लैक टी</h4><p class="mi-desc">कड़क और शुद्ध</p><span class="price">₹10</span></div></div>
+      <div class="menu-item reveal"><div class="mi-img"><span style="font-size:60px;display:grid;place-items:center;height:100%">🍋</span></div><div class="mi-body"><h4>लेमन टी</h4><p class="mi-desc">ताज़गी भरा स्वाद</p><span class="price">₹15</span></div></div>
+      <div class="menu-item reveal"><div class="mi-img"><span style="font-size:60px;display:grid;place-items:center;height:100%">☕</span></div><div class="mi-body"><h4>हॉट कॉफ़ी</h4><p class="mi-desc">रिच और क्रीमी</p><span class="price">₹20</span></div></div>
+      <div class="menu-item reveal"><div class="mi-img"><span style="font-size:60px;display:grid;place-items:center;height:100%">🥤</span></div><div class="mi-body"><h4>लेमन आइस्ड टी</h4><p class="mi-desc">ठंडक का एहसास</p><span class="price">₹30</span></div></div>
+      <div class="menu-item reveal"><div class="mi-img"><span style="font-size:60px;display:grid;place-items:center;height:100%">🥛</span></div><div class="mi-body"><h4>लस्सी</h4><p class="mi-desc">घर जैसी मलाईदार</p><span class="price">₹30</span></div></div>
+      <div class="menu-item reveal"><div class="mi-img"><span style="font-size:60px;display:grid;place-items:center;height:100%">🧋</span></div><div class="mi-body"><h4>कोल्ड कॉफ़ी</h4><p class="mi-desc">ताज़ा और ऊर्जावान</p><span class="price">₹40</span></div></div>
+    </div>
+    <p class="menu-note">* सभी कीमें आउटलेट स्थान के अनुसार थोड़ी भिन्न हो सकती हैं।</p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section id="process">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">कैसे शुरू करें</div>
+      <h2>फ्रेंचाइजी बुकिंग प्रोसेस</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><h4>एन्क्वायरी करें</h4><p>फॉर्म भरें या कॉल करें</p></div>
+      <div class="step reveal"><h4>काउंसलिंग</h4><p>हमारी टीम से बात करें</p></div>
+      <div class="step reveal"><h4>लोकेशन फाइनल</h4><p>साइट विज़िट और अप्रूवल</p></div>
+      <div class="step reveal"><h4>एग्रीमेंट और पेमेंट</h4><p>दस्तावेज़ और बुकिंग</p></div>
+      <div class="step reveal"><h4>सेटअप और ओपनिंग</h4><p>इंस्टॉलेशन, ट्रेनिंग, लॉन्च</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- REQUIREMENTS -->
+<section style="background:var(--cream-2)">
+  <div class="container req-grid">
+    <div class="reveal">
+      <div class="sec-eyebrow" style="text-align:left">आवश्यकताएँ</div>
+      <h3 style="font-size:clamp(24px,3vw,32px);color:var(--maroon);margin-bottom:24px;font-weight:400">फ्रेंचाइजी के लिए क्या चाहिए?</h3>
+      <div class="req-list">
+        <div class="req-item"><div class="ic">📐</div><div><b>150–250 sq.ft. स्पेस</b><span>मार्केट एरिया या हाई फुटफॉल लोकेशन</span></div></div>
+        <div class="req-item"><div class="ic">💰</div><div><b>₹2,55,000 + GST निवेश</b><span>पैकेज कॉस्ट (अतिरिक्त वर्किंग कैपिटल अलग)</span></div></div>
+        <div class="req-item"><div class="ic">⚡</div><div><b>बिजली और पानी कनेक्शन</b><span>बेसिक यूटिलिटीज़ उपलब्ध</span></div></div>
+        <div class="req-item"><div class="ic">👥</div><div><b>1–2 स्टाफ मेंबर्स</b><span>ट्रेनिंग हमारी तरफ से प्रदान</span></div></div>
+        <div class="req-item"><div class="ic">📄</div><div><b>बेसिक डॉक्यूमेंट्स</b><span>आधार, पैन, बैंक डिटेल्स</span></div></div>
+      </div>
+    </div>
+    <div class="req-visual reveal">
+      <img src="images/franchise-poster.jpeg" alt="Keshar Franchise Outlet Setup">
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="gallery">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow" style="color:var(--gold-2)">हमारे आउटलेट्स</div>
+      <h2>आउटलेट और ब्रांड गैलरी</h2>
+      <p>देशभर में 512+ आउटलेट्स – हर एक केशर की पहचान के साथ</p>
+    </div>
+    <div class="gal-grid">
+      <div class="gal-item tall reveal" data-cap="प्रीमियम आउटलेट सेटअप"><img src="images/franchise-poster.jpeg" alt="Outlet"></div>
+      <div class="gal-item reveal" data-cap="गुड़ की चाय – सिग्नेचर"><img src="images/hero-chai.jpeg" alt="Chai"></div>
+      <div class="gal-item reveal" data-cap="TEA – Magic Key of a Mind"><img src="images/tea-poster.jpeg" alt="Poster"></div>
+      <div class="gal-item wide reveal" data-cap="ब्रांड पोस्टर"><img src="images/gallery-gatha-2.jpeg" alt="Brand"></div>
+      <div class="gal-item reveal" data-cap="केशर कप – असली स्वाद"><img src="images/keshar-cup.jpeg" alt="Cup"></div>
+      <div class="gal-item reveal" data-cap="डिस्ट्रिक्ट हेड फ्रेंचाइजी"><img src="images/gallery-dhf-2.jpeg" alt="DHF"></div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="container">
+    <div class="sec-head reveal">
+      <div class="sec-eyebrow">सामान्य प्रश्न</div>
+      <h2>अक्सर पूछे जाने वाले प्रश्न</h2>
+    </div>
+    <div class="faq-wrap">
+      <div class="faq-item reveal"><button class="faq-q">फ्रेंचाइजी पैकेज में क्या-क्या शामिल है?<span class="chev">⌄</span></button><div class="faq-a"><div class="faq-a-inner">₹2,55,000 + GST में शामिल है: 8ft स्टेनलेस स्टील सर्विस काउंटर, गैस बर्नर, वॉश बेसिन, टेबल, LED एक्रेलिक बोर्ड, स्क्रॉलिंग LED बोर्ड, मेन्यू कार्ड, टी बेनिफिट्स प्रिंट, ब्रांडिंग फ्रेम्स, ब्रांड मैस्कट, किचन इक्विपमेंट और क्रॉकरी।</div></div></div>
+      <div class="faq-item reveal"><button class="faq-q">क्या कोई रॉयल्टी या मासिक शुल्क है?<span class="chev">⌄</span></button><div class="faq-a"><div class="faq-a-inner">विवरण के लिए कृपया हमारी टीम से संपर्क करें – हर पार्टनरशिप मॉडल की शर्तें पारदर्शी रूप से साझा की जाती हैं।</div></div></div>
+      <div class="faq-item reveal"><button class="faq-q">सेटअप में कितना समय लगता है?<span class="chev">⌄</span></button><div class="faq-a"><div class="faq-a-inner">सामान्यतः लोकेशन अप्रूवल के बाद 15–30 दिनों में आउटलेट तैयार हो जाता है।</div></div></div>
+      <div class="faq-item reveal"><button class="faq-q">क्या ट्रेनिंग दी जाती है?<span class="chev">⌄</span></button><div class="faq-a"><div class="faq-a-inner">हाँ – चाय बनाने की पूरी ट्रेनिंग, स्टाफ मैनेजमेंट और ऑपरेशनल गाइडेंस शामिल है।</div></div></div>
+      <div class="faq-item reveal"><button class="faq-q">क्या मैं अपने जिले में डिस्ट्रिक्ट हेड फ्रेंचाइजी ले सकता हूँ?<span class="chev">⌄</span></button><div class="faq-a"><div class="faq-a-inner">हाँ, डिस्ट्रिक्ट हेड फ्रेंचाइजी मॉडल उपलब्ध है। विवरण के लिए सीधे संपर्क करें।</div></div></div>
+      <div class="faq-item reveal"><button class="faq-q">लोकेशन कौन चुनता है?<span class="chev">⌄</span></button><div class="faq-a"><div class="faq-a-inner">आप लोकेशन सुझाते हैं, हमारी टीम फुटफॉल और विज़िबिलिटी के आधार पर अप्रूवल करती है।</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ENQUIRY -->
+<section id="enquiry" class="enquiry">
+  <div class="container enq-grid">
+    <div class="enq-info reveal">
+      <div class="sec-eyebrow" style="color:var(--gold-2);text-align:left">संपर्क करें</div>
+      <h2>आज ही अपना<br>फ्रेंचाइजी सफर शुरू करें</h2>
+      <p>फॉर्म भरें – हमारी टीम 24 घंटों के भीतर आपसे संपर्क करेगी। या सीधे कॉल करें।</p>
+      <div class="enq-contact">
+        <a href="tel:+919016100100"><div class="ic">📞</div><div><b>+91 90161 00100</b><span>फ्रेंचाइजी हेल्पलाइन</span></div></a>
+        <a href="tel:+919040052005"><div class="ic">📞</div><div><b>+91 90400 52005</b><span>अतिरिक्त हेल्पलाइन</span></div></a>
+        <a href="https://wa.me/919016100100" target="_blank" rel="noopener"><div class="ic">💬</div><div><b>WhatsApp पर बात करें</b><span>तुरंत रिस्पॉन्स</span></div></a>
+      </div>
+    </div>
+    <div class="form-card reveal">
+      <div id="formWrap">
+        <h3>फ्रेंचाइजी एन्क्वायरी फॉर्म</h3>
+        <p>सभी फील्ड भरें – ताकि हम आपको बेहतर गाइड कर सकें।</p>
+        <form id="enqForm" novalidate>
+          <div class="f-row">
+            <div class="f-group"><label>पूरा नाम *</label><input type="text" name="name" required placeholder="आपका नाम"></div>
+            <div class="f-group"><label>मोबाइल नंबर *</label><input type="tel" name="phone" required placeholder="+91 XXXXX XXXXX" pattern="[0-9+ ]{10,15}"></div>
+          </div>
+          <div class="f-row">
+            <div class="f-group"><label>ईमेल</label><input type="email" name="email" placeholder="optional@email.com"></div>
+            <div class="f-group"><label>शहर / राज्य *</label><input type="text" name="city" required placeholder="जैसे: इंदौर, MP"></div>
+          </div>
+          <div class="f-group">
+            <label>रुचि का क्षेत्र *</label>
+            <select name="interest" required>
+              <option value="">चुनें…</option>
+              <option>शॉप फ्रेंचाइजी (Shop Franchise)</option>
+              <option>डिस्ट्रिक्ट हेड फ्रेंचाइजी (District Head Franchise)</option>
+              <option>सिर्फ जानकारी चाहिए</option>
+            </select>
+          </div>
+          <div class="f-group">
+            <label>संदेश</label>
+            <textarea name="message" placeholder="अपने बारे में या लोकेशन के बारे में बताएं…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-gold" style="width:100%;justify-content:center">एन्क्वायरी भेजें ✦</button>
+          <p class="form-note">सबमिट करने पर आप सहमत होते हैं कि हमारी टीम आपसे <b>कॉल / WhatsApp</b> पर संपर्क कर सकती है।</p>
+        </form>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <div class="tick">✓</div>
+        <h3>धन्यवाद!</h3>
+        <p>आपकी एन्क्वायरी मिल गई है।<br>हमारी टीम जल्द ही आपसे संपर्क करेगी।</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="logo-text">केशर<small style="font-size:10px;letter-spacing:2.5px">AMRUTTULYA</small></div>
+        <p>भारत की सबसे मशहूर गुड़ की चाय। 512+ आउटलेट्स, 12+ राज्य – हर कप में अमृततुल्य स्वाद।</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="YouTube">▶️</a>
+          <a href="https://wa.me/919016100100" aria-label="WhatsApp">💬</a>
+        </div>
+      </div>
+      <div class="foot-col">
+        <h4>क्विक लिंक्स</h4>
+        <ul>
+          <li><a href="#about">हमारे बारे में</a></li>
+          <li><a href="#menu">मेन्यू</a></li>
+          <li><a href="#investment">निवेश</a></li>
+          <li><a href="#package">पैकेज</a></li>
+          <li><a href="#gallery">गैलरी</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>फ्रेंचाइजी</h4>
+        <ul>
+          <li><a href="#process">बुकिंग प्रोसेस</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#enquiry">एन्क्वायरी</a></li>
+          <li><a href="tel:+919016100100">+91 90161 00100</a></li>
+          <li><a href="tel:+919040052005">+91 90400 52005</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>संपर्क</h4>
+        <ul>
+          <li><a href="tel:+919016100100">📞 +91 90161 00100</a></li>
+          <li><a href="tel:+919040052005">📞 +91 90400 52005</a></li>
+          <li><a href="https://wa.me/919016100100">💬 WhatsApp करें</a></li>
+          <li style="font-size:13px;color:#8a715a;margin-top:8px">सोम–शनि: सुबह 9 – रात 8</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2025 Keshar Amruttulya. सर्वाधिकार सुरक्षित।</span>
+      <span>अमृततुल्य गुड़ की चाय ✦ Brewing dreams into reality, one cup at a time.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING BUTTONS -->
+<a href="https://wa.me/919016100100" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">💬</a>
+<a href="tel:+919016100100" class="call-float" aria-label="Call">📞</a>
+
+<script>
+// Mobile nav
+const hamBtn = document.getElementById('hamBtn');
+const navLinks = document.getElementById('navLinks');
+hamBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+navLinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navLinks.classList.remove('open')));
+
+// Scroll reveal
+const revealObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); revealObs.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => revealObs.observe(el));
+
+// FAQ accordion
+document.querySelectorAll('.faq-q').forEach(btn => {
+  btn.addEventListener('click', () => {
+    const item = btn.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(i => {
+      i.classList.remove('open');
+      i.querySelector('.faq-a').style.maxHeight = null;
+    });
+    if (!wasOpen) {
+      item.classList.add('open');
+      const a = item.querySelector('.faq-a');
+      a.style.maxHeight = a.scrollHeight + 'px';
+    }
+  });
+});
+
+// Form submit
+document.getElementById('enqForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  if (!this.checkValidity()) { this.reportValidity(); return; }
+  const data = Object.fromEntries(new FormData(this).entries());
+  // Open WhatsApp with prefilled message
+  const msg = 'नमस्ते! मैं Keshar Amruttulya फ्रेंचाइजी में रुचि रखता/रखती हूँ।%0A%0A' +
+    'नाम: ' + encodeURIComponent(data.name) + '%0A' +
+    'फोन: ' + encodeURIComponent(data.phone) + '%0A' +
+    'शहर: ' + encodeURIComponent(data.city) + '%0A' +
+    'रुचि: ' + encodeURIComponent(data.interest) +
+    (data.message ? '%0Aसंदेश: ' + encodeURIComponent(data.message) : '');
+  window.open('https://wa.me/919016100100?text=' + msg, '_blank');
+  document.getElementById('formWrap').style.display = 'none';
+  document.getElementById('formSuccess').style.display = 'block';
+});
+
+// Nav shrink on scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.style.background = window.scrollY > 60 ? 'rgba(43,22,8,.97)' : 'rgba(43,22,8,.92)';
+});
+</script>
+</body>
+</html>
